@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-04",
+    "scan_time": "10:48 UTC",
+    "approved": [],
+    "broader": []
+  },
+  {
     "date": "2026-12-03",
     "scan_time": "21:09 UTC",
     "approved": [],
@@ -128,12 +134,6 @@
   {
     "date": "2026-11-04",
     "scan_time": "01:36 UTC",
-    "approved": [],
-    "broader": []
-  },
-  {
-    "date": "2026-11-03",
-    "scan_time": "03:03 UTC",
     "approved": [],
     "broader": []
   }
